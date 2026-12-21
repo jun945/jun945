@@ -10,13 +10,13 @@ I build small projects that run offline. Two questions behind my recent work: ho
 
 A six-wave brick breaker with synthesized sound. Break four bricks in a row to increase your score multiplier. The final core takes 30 hits.
 
-[Run it locally](https://github.com/jun945/neon-breaker#play) · [Explore the physics](https://github.com/jun945/neon-breaker/blob/main/game/src/world.js) · [See how the sound works](https://github.com/jun945/neon-breaker/blob/main/game/src/audio.js)
+**[Play online · 在线试玩](https://jun945.github.io/neon-breaker/game/)** · [Run it locally](https://github.com/jun945/neon-breaker#play) · [Explore the physics](https://github.com/jun945/neon-breaker/blob/main/game/src/world.js) · [See how the sound works](https://github.com/jun945/neon-breaker/blob/main/game/src/audio.js)
 
 ## [GTA VI Twitch Forecaster](https://github.com/jun945/gta6-forecaster) · Python 3.13
 
-A forecasting experiment for launch-day Twitch viewership. The model gives more weight to games with similar pre-launch audiences, then uses the first hour of live data to estimate a range of viewer counts for each following hour.
+A forecasting experiment for launch-day Twitch viewership. The model gives more weight to games with similar opening-hour viewer counts, then uses the first hour of live data to estimate a range of viewer counts for each following hour.
 
-[Read the model](https://github.com/jun945/gta6-forecaster/blob/main/main.py) · [Run instructions (input data required)](https://github.com/jun945/gta6-forecaster#run-it)
+[Read the model](https://github.com/jun945/gta6-forecaster/blob/main/main.py) · [Run the included example](https://github.com/jun945/gta6-forecaster#run-it)
 
 ---
 
